@@ -1,0 +1,87 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.transfer-container{
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome__message{
+    margin-top: 70px;
+    margin-left: 50px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bolder;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.transfer-container > div{
+    margin: 20px;
+    margin-top: 40px;
+    width: 400px;
+    height: 250px;
+    border: 1px solid grey;
+    border-radius: 20px;
+    background: rgb(132, 29, 29);
+}
+
+/* styling the balance card */
+.account__balance{
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 22px;
+    color: white;
+}
+
+.balance__card{
+    margin-top: 25px;
+    color: white;
+    margin-left: 50px;
+}
+
+/* styling the transfer card and the loan text together */
+.transfer__card, .Loan__text{
+    margin-top: 30px;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+input{
+    margin-left: 40px;
+    margin-top: 20px;
+}
+
+input, id{
+    height: 30px;
+    width: 200px;
+    outline: none;
+    border: none;
+    padding: 10px;
+}
+
+.input__span, .input__amount{
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+ 
+/* styling the transfer btn with loan btn */
+.transfer__btn, .loan__btn{
+    margin-left: 40px;
+    width: 150px;
+    height: 30px;
+    margin-top: 20px;
+    background: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}

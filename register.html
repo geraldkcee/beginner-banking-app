@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PaySwift Registration Form</title>
+    <link rel="stylesheet" href="register.css" />
+  </head>
+  <body>
+    <!--for the form-->
+    <div class="reg-container">
+      <p class="form-para">Register & get <span id="free">FREE</span> $100</p>
+      <form id="form">
+        <label for="name">Full Name:</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your fullname"
+          required
+        />
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="password" required />
+        <!--button-->
+        <button class="reg-creation">Register</button>
+
+        <label class="label-login" for="name"
+          >have an account? <a href="login.html">login</a></label
+        >
+      </form>
+    </div>
+
+    <!--Footer-->
+    <footer>
+      <p class="copy">&copy; PaySwift Banking App</p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

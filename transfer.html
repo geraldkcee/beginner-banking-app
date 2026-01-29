@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PaySwift</title>
+    <link rel="stylesheet" href="transfer.css" />
+  </head>
+  <body>
+    <p class="welcome__message">welcome</p>
+    <div class="transfer-container">
+      <!--balance display-->
+      <div class="balance">
+        <h4 class="account__balance">Account balance:</h4>
+        <h2 class="balance__card">$</h2>
+      </div>
+
+      <!--for the transfer-->
+      <div class="transfer-card">
+        <h5 class="transfer__card">Transfer Money</h5>
+        <input
+          type="text"
+          id="transfer__input"
+          placeholder="Beneficiary's Name"
+        /><span class="input__span">Transfer To</span>
+
+        <input type="text" id="transfer__amount" placeholder="Amount" /><span
+          class="input__amount"
+          >Amount</span
+        ><br />
+        <button class="transfer__btn">Send</button>
+      </div>
+
+      <!--loan card-->
+      <div class="loan">
+        <h4 class="Loan__text">Request Loan</h4>
+        <input type="text" id="loan__request" placeholder="Loan Amount" />
+        <button class="loan__btn">Request</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
